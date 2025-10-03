@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Formulario avanzado</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Formulario con validaciones</h1>
+
+  <form id="registroForm">
+    <label>Nombre completo:</label>
+    <input type="text" id="nombre" required>
+
+    <label>Email:</label>
+    <input type="email" id="email" required>
+
+    <label>Contraseña (mínimo 6 caracteres):</label>
+    <input type="password" id="password" minlength="6" required>
+
+    <label>País:</label>
+    <select id="pais" required>
+      <option value="">-- Selecciona --</option>
+      <option value="es">España</option>
+      <option value="mx">México</option>
+      <option value="ar">Argentina</option>
+    </select>
+
+    <label>Preferencia:</label>
+    <input type="radio" name="preferencia" value="frontend"> Frontend
+    <input type="radio" name="preferencia" value="backend"> Backend
+
+    <label>
+      <input type="checkbox" id="terminos" required> Acepto los términos
+    </label>
+
+    <button type="submit">Registrarme</button>
+  </form>
+
+  <p id="mensaje"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>

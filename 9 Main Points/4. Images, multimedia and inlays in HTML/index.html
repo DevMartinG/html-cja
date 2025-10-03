@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Guía visual: multimedia en HTML</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        line-height: 1.5;
+        padding: 28px;
+        max-width: 960px;
+        margin: auto;
+      }
+      h1, h2 {
+        margin-top: 1.2rem;
+      }
+      section {
+        border: 1px solid #ddd;
+        padding: 16px;
+        margin: 16px 0;
+        border-radius: 8px;
+        background: #fafafa;
+      }
+      .ejemplo {
+        margin: 12px 0;
+      }
+      pre {
+        background: #222;
+        color: #eee;
+        padding: 12px;
+        border-radius: 6px;
+        font-size: 13px;
+        overflow-x: auto;
+      }
+      code {
+        font-family: "Courier New", monospace;
+      }
+      .nota {
+        font-size: 0.95rem;
+        color: #444;
+      }
+      video, audio, iframe, img {
+        max-width: 100%;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Guía visual: imágenes y multimedia en HTML</h1>
+    <p class="nota">
+      Aquí veremos cómo funcionan etiquetas como <code>&lt;img&gt;</code>, 
+      <code>&lt;audio&gt;</code>, <code>&lt;video&gt;</code> y 
+      <code>&lt;iframe&gt;</code>.
+    </p>
+
+    <section>
+      <h2>1) Imagen básica</h2>
+      <p class="ejemplo">
+        <img src="https://via.placeholder.com/300x150.png?text=Ejemplo+IMG"
+             alt="Imagen de ejemplo" />
+      </p>
+      <pre><code>&lt;img src="imagen.png" alt="Texto alternativo"&gt;</code></pre>
+      <p class="nota">
+        <strong>src</strong>: ruta del archivo.  
+        <strong>alt</strong>: texto alternativo (muy importante para accesibilidad y SEO).  
+      </p>
+    </section>
+
+    <section>
+      <h2>2) Imagen con título</h2>
+      <p class="ejemplo">
+        <img src="https://via.placeholder.com/200x100.png?text=Logo"
+             alt="Logo de ejemplo"
+             title="Este es un tooltip al pasar el mouse" />
+      </p>
+      <pre><code>&lt;img src="logo.png" alt="Logo" title="Tooltip"&gt;</code></pre>
+      <p class="nota">El atributo <code>title</code> muestra un tooltip al pasar el ratón.</p>
+    </section>
+
+    <section>
+      <h2>3) Audio</h2>
+      <p class="ejemplo">
+        <audio controls>
+          <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+          Tu navegador no soporta el elemento <code>audio</code>.
+        </audio>
+      </p>
+      <pre><code>&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;</code></pre>
+      <p class="nota">
+        El atributo <code>controls</code> agrega controles (play, pause, volumen).  
+      </p>
+    </section>
+
+    <section>
+      <h2>4) Video</h2>
+      <p class="ejemplo">
+        <video controls width="400">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+          Tu navegador no soporta el elemento <code>video</code>.
+        </video>
+      </p>
+      <pre><code>&lt;video controls width="400"&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+      <p class="nota">
+        Puedes usar <code>autoplay</code>, <code>loop</code>, <code>muted</code>, etc.
+      </p>
+    </section>
+
+    <section>
+      <h2>5) Incrustar otra página con &lt;iframe&gt;</h2>
+      <p class="ejemplo">
+        <iframe src="https://www.wikipedia.org" width="100%" height="300"></iframe>
+      </p>
+      <pre><code>&lt;iframe src="https://www.wikipedia.org" width="600" height="400"&gt;&lt;/iframe&gt;</code></pre>
+      <p class="nota">
+        Un <code>iframe</code> incrusta otra página dentro de la actual.  
+        ⚠️ Puede afectar seguridad y performance; úsalo con cuidado.  
+      </p>
+    </section>
+
+    <section>
+      <h2>6) Ejemplo interactivo con JavaScript</h2>
+      <p class="ejemplo">
+        <img src="https://via.placeholder.com/150.png?text=Haz+clic"
+             alt="Imagen clickeable"
+             id="img-demo" />
+      </p>
+      <pre><code>&lt;img src="imagen.png" alt="Ejemplo" id="img-demo"&gt;
+&lt;script&gt;
+  document.getElementById("img-demo").onclick = () =&gt; {
+    alert("¡Has hecho clic en la imagen!");
+  };
+&lt;/script&gt;</code></pre>
+    </section>
+
+    <footer style="margin-top: 28px; font-size: 0.9rem; color: #666">
+      <p>
+        Archivo de demostración: ejemplos de <code>&lt;img&gt;</code>, 
+        <code>&lt;audio&gt;</code>, <code>&lt;video&gt;</code> y <code>&lt;iframe&gt;</code>.
+      </p>
+    </footer>
+
+    <script>
+      // Ejemplo JS para hacer clic en la imagen
+      document.getElementById("img-demo").addEventListener("click", () => {
+        alert("¡Imagen clickeada!");
+      });
+    </script>
+  </body>
+</html>

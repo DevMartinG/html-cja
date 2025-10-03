@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etiquetas de texto y contenido</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f9f9f9;
+        padding: 20px;
+        line-height: 1.6;
+      }
+      h1 {
+        color: #2c3e50;
+        border-bottom: 2px solid #ddd;
+        padding-bottom: 8px;
+      }
+      h2 {
+        margin-top: 20px;
+        color: #34495e;
+      }
+      p {
+        color: #555;
+      }
+      strong {
+        color: #e74c3c;
+      }
+      em {
+        color: #2980b9;
+      }
+      .resaltado {
+        background: yellow;
+        padding: 2px 4px;
+      }
+      a {
+        color: #27ae60;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Ejemplo de etiquetas de texto en HTML</h1>
+
+    <h2>Encabezados</h2>
+    <p>
+      Los encabezados van del <code>&lt;h1&gt;</code> al
+      <code>&lt;h6&gt;</code>. Sirven para dar jerarquía al contenido.
+    </p>
+    <h1>Título principal (h1)</h1>
+    <h2>Subtítulo (h2)</h2>
+    <h3>Sub-subtítulo (h3)</h3>
+    <h4>h4</h4>
+    <h5>h5</h5>
+    <h6>h6</h6>
+
+    <h2>Párrafos y énfasis</h2>
+    <p>
+      Este es un párrafo normal. Aquí usamos
+      <strong>strong para dar importancia</strong> y
+      <em>em para dar énfasis</em>.
+    </p>
+
+    <p>
+      También puedes usar <span class="resaltado">span</span> para marcar una
+      palabra o parte del texto y aplicar estilos personalizados.
+    </p>
+
+    <p>
+      A veces quieres un <br />
+      salto de línea sin empezar un nuevo párrafo.
+    </p>
+
+    <h2>Enlaces</h2>
+    <p>
+      Haz clic en este
+      <a href="https://developer.mozilla.org/es/docs/Web/HTML"
+        >enlace a MDN (documentación HTML)</a
+      >
+      para aprender más.
+    </p>
+
+    <button id="btn-demo">Cambiar estilo con JS</button>
+
+    <script>
+      // Con JS podemos manipular el texto dinámicamente
+      document.getElementById("btn-demo").addEventListener("click", function () {
+        document.querySelector(".resaltado").style.background = "lightgreen";
+        alert("Se cambió el color del span resaltado.");
+      });
+    </script>
+  </body>
+</html>

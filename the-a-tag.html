@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Demostración completa de la etiqueta &lt;a&gt;</title>
+    <style>
+      /* Estilos sencillos para que el ejemplo sea legible */
+      body {
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial;
+        line-height: 1.5;
+        padding: 28px;
+        max-width: 980px;
+        margin: auto;
+      }
+      h1,
+      h2 {
+        margin-top: 1.2rem;
+      }
+      section {
+        border: 1px solid #ddd;
+        padding: 16px;
+        margin: 16px 0;
+        border-radius: 8px;
+        background: #fafafa;
+      }
+      .ejemplo {
+        margin: 8px 0;
+      }
+      pre {
+        background: #222;
+        color: #eee;
+        padding: 12px;
+        overflow: auto;
+        border-radius: 6px;
+        font-size: 13px;
+      }
+      code {
+        font-family: "Courier New", monospace;
+      }
+      .nota {
+        font-size: 0.95rem;
+        color: #444;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .btn-like {
+        display: inline-block;
+        padding: 8px 12px;
+        border-radius: 6px;
+        text-decoration: none;
+        border: 1px solid #777;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Guía visual: etiqueta &lt;a&gt; (anchor)</h1>
+    <p class="nota">
+      Este documento muestra usos prácticos, buenas prácticas y cómo
+      <strong>mostrar texto que contenga etiquetas</strong> sin que el navegador
+      las interprete.
+    </p>
+
+    <section>
+      <h2>1) Sintaxis básica</h2>
+      <p class="ejemplo">
+        <a href="https://www.wikipedia.org" title="Ir a Wikipedia"
+          >Ir a Wikipedia (enlace externo)</a
+        >
+      </p>
+      <pre><code>&lt;a href="https://www.wikipedia.org"&gt;Ir a Wikipedia&lt;/a&gt;</code></pre>
+      <p class="nota">
+        El atributo <code>href</code> indica la referencia (hypertext
+        reference). El texto entre inicio y cierre es lo que verá y podrá clicar
+        el usuario.
+      </p>
+    </section>
+
+    <section>
+      <h2>2) Enlace interno (otra página de tu sitio)</h2>
+      <p class="ejemplo"><a href="about.html">Ir a about.html</a></p>
+      <pre><code>&lt;a href="about.html"&gt;Ir a about.html&lt;/a&gt;</code></pre>
+      <p class="nota">
+        Rutas relativas como <code>about.html</code> funcionan dentro del mismo
+        sitio/proyecto.
+      </p>
+    </section>
+
+    <section>
+      <h2>
+        3) Enlace a una sección dentro de la misma página (fragmento / ancla)
+      </h2>
+      <p class="ejemplo">
+        <a href="#contacto">Ir a sección Contacto (en esta misma página)</a>
+      </p>
+      <pre><code>&lt;a href="#contacto"&gt;Ir a sección Contacto&lt;/a&gt;</code></pre>
+
+      <p style="margin-top: 14px">
+        <strong>Destino (un poco más abajo):</strong>
+      </p>
+      <div style="height: 40px"></div>
+      <!-- Sección destino -->
+      <h2 id="contacto">Contacto (destino del ancla)</h2>
+      <p class="nota">
+        El atributo <code>id</code> marca el punto de destino; el enlace usa
+        <code>#id</code> para saltar allí.
+      </p>
+    </section>
+
+    <section>
+      <h2>4) Abrir en nueva pestaña y seguridad</h2>
+      <p class="ejemplo">
+        <a
+          href="https://www.youtube.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Abrir YouTube en nueva pestaña (con rel seguro)</a
+        >
+      </p>
+      <pre><code>&lt;a href="https://..." target="_blank" rel="noopener noreferrer"&gt;Abrir en nueva pestaña&lt;/a&gt;</code></pre>
+      <p class="nota">
+        Cuando usas <code>target="_blank"</code> es buena práctica añadir
+        <code>rel="noopener noreferrer"</code> para evitar que la página
+        enlazada pueda manipular la ventana que la abrió (prevención de riesgo
+        de seguridad y performance).
+      </p>
+    </section>
+
+    <section>
+      <h2>5) Enlace a correo y teléfono</h2>
+      <p class="ejemplo">
+        <a href="mailto:ejemplo@correo.com">Enviar email a ejemplo@correo.com</a
+        ><br />
+        <a href="tel:+34123456789">Llamar al +34 123 456 789</a>
+      </p>
+      <pre><code>&lt;a href="mailto:ejemplo@correo.com"&gt;Enviar email&lt;/a&gt;
+&lt;a href="tel:+34123456789"&gt;Llamar&lt;/a&gt;</code></pre>
+      <p class="nota">
+        Estos tipos de enlaces lanzan la app de correo o la app de teléfono en
+        dispositivos compatibles.
+      </p>
+    </section>
+
+    <section>
+      <h2>6) Enlace para descargar un archivo</h2>
+      <p class="ejemplo">
+        <!-- El atributo download sugiere descarga en lugar de navegación -->
+        <a href="fichero-de-ejemplo.txt" download="ejemplo.txt" class="btn-like"
+          >Descargar ejemplo.txt</a
+        >
+      </p>
+      <pre><code>&lt;a href="fichero-de-ejemplo.txt" download="ejemplo.txt"&gt;Descargar&lt;/a&gt;</code></pre>
+      <p class="nota">
+        El atributo <code>download</code> sugiere al navegador que descargue el
+        recurso. El nombre final puede depender del servidor o del navegador.
+      </p>
+    </section>
+
+    <section>
+      <h2>7) Enlazar una imagen o un elemento (enlace que rodea un bloque)</h2>
+      <p class="ejemplo">
+        <a href="https://example.com" title="Ir a example.com">
+          <img
+            src="https://via.placeholder.com/140x70.png?text=Ejemplo"
+            alt="Imagen ejemplo"
+            style="vertical-align: middle"
+          />
+          <span>Ir a example.com</span>
+        </a>
+      </p>
+      <pre><code>&lt;a href="https://example.com"&gt;
+  &lt;img src="imagen.png" alt="..."&gt;
+  Texto o contenido
+&lt;/a&gt;</code></pre>
+      <p class="nota">
+        Un enlace puede envolver imágenes, bloques o elementos inline; todo
+        aquello dentro se convierte en activable.
+      </p>
+    </section>
+
+    <section>
+      <h2>
+        8) ¿Cómo mostrar etiquetas &lt;como esta&gt; como texto (escapar)?
+      </h2>
+      <p>
+        Si quieres que el navegador muestre la etiqueta en pantalla en vez de
+        interpretarla, usa entidades:
+      </p>
+      <pre><code>&lt;p&gt;Esta es la etiqueta &amp;lt;a&amp;gt; de inicio y esta &amp;lt;/a&amp;gt; de cierre&lt;/p&gt;</code></pre>
+      <p class="ejemplo">
+        Resultado visual:
+        <code
+          >Esta es la etiqueta &lt;a&gt; de inicio y esta &lt;/a&gt; de
+          cierre</code
+        >
+      </p>
+      <p class="nota">
+        Escapar evita que el navegador ejecute la sintaxis HTML; lo muestra
+        literalmente.
+      </p>
+    </section>
+
+    <section>
+      <h2>9) Accesibilidad y atributos útiles</h2>
+      <ul>
+        <li>
+          <code>title</code>: texto extra que algunos navegadores muestran al
+          pasar el ratón.
+        </li>
+        <li>
+          <code>rel</code>: relación entre documento actual y destino (útil para
+          seguridad y SEO).
+        </li>
+        <li>
+          <code>aria-label</code>: nombre accesible cuando el texto visible no
+          describe la acción (ej. iconos).
+        </li>
+      </ul>
+      <p class="ejemplo">
+        <a
+          href="https://twitter.com"
+          aria-label="Abrir Twitter"
+          title="Abrir Twitter"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Twitter (ejemplo)</a
+        >
+      </p>
+    </section>
+
+    <section>
+      <h2>10) Código de ejemplo (todo junto)</h2>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Ejemplo anchors&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;a href="https://www.example.com"&gt;Enlace externo&lt;/a&gt;
+    &lt;a href="#seccion"&gt;Enlace interno&lt;/a&gt;
+    &lt;!-- etc. --&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      <p class="nota">
+        Guarda todo esto como <code>.html</code> y ábrelo para probar.
+      </p>
+    </section>
+
+    <section>
+      <h2>11) Pequeña demostración JavaScript (opcional)</h2>
+      <p class="ejemplo">
+        Haz clic en el enlace para ver que podemos capturar eventos y evitar el
+        comportamiento por defecto:
+      </p>
+      <p>
+        <a href="https://www.example.com" id="link-demo"
+          >Enlace demo (se previene la navegación)</a
+        >
+      </p>
+      <script>
+        // Este script muestra cómo podemos "interceptar" el clic,
+        // útil para Single Page Apps o para confirmar acciones.
+        document
+          .getElementById("link-demo")
+          .addEventListener("click", function (e) {
+            e.preventDefault(); // evita que el enlace nos lleve a example.com
+            alert(
+              "Se interceptó el clic. Aquí podrías hacer algo: abrir un modal, registrar la acción, etc."
+            );
+          });
+      </script>
+    </section>
+
+    <footer style="margin-top: 28px; font-size: 0.9rem; color: #666">
+      <p>
+        Archivo de demostración: contiene ejemplos de <code>&lt;a&gt;</code> y
+        notas sobre accesibilidad y seguridad.
+      </p>
+    </footer>
+  </body>
+</html>

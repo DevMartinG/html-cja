@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Listas y Tablas en HTML</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+      padding: 28px;
+      max-width: 960px;
+      margin: auto;
+    }
+
+    section {
+      border: 1px solid #ddd;
+      padding: 16px;
+      margin: 16px 0;
+      border-radius: 8px;
+      background: #fafafa;
+    }
+
+    ul, ol {
+      padding-left: 24px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background: #eee;
+    }
+
+    pre {
+      background: #222;
+      color: #eee;
+      padding: 12px;
+      overflow: auto;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+
+    .nota {
+      font-size: 0.95rem;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <h1>Listas y Tablas en HTML</h1>
+  <p class="nota">Las listas y tablas permiten organizar información. Son básicas para menús, datos estructurados, reportes, etc.</p>
+
+  <section>
+    <h2>1) Lista no ordenada (&lt;ul&gt;)</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+    <pre><code>&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+  &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>2) Lista ordenada (&lt;ol&gt;)</h2>
+    <ol>
+      <li>Registrarse</li>
+      <li>Iniciar sesión</li>
+      <li>Configurar perfil</li>
+    </ol>
+    <pre><code>&lt;ol&gt;
+  &lt;li&gt;Registrarse&lt;/li&gt;
+  &lt;li&gt;Iniciar sesión&lt;/li&gt;
+  &lt;li&gt;Configurar perfil&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>3) Lista de definiciones (&lt;dl&gt;)</h2>
+    <dl>
+      <dt>HTML</dt>
+      <dd>Lenguaje de marcado para la web.</dd>
+      <dt>CSS</dt>
+      <dd>Lenguaje de estilos para dar diseño.</dd>
+      <dt>JS</dt>
+      <dd>Lenguaje de programación para la web.</dd>
+    </dl>
+    <pre><code>&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;Lenguaje de marcado para la web.&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>4) Tabla básica</h2>
+    <table>
+      <tr>
+        <th>Nombre</th>
+        <th>Edad</th>
+        <th>País</th>
+      </tr>
+      <tr>
+        <td>Ana</td>
+        <td>28</td>
+        <td>España</td>
+      </tr>
+      <tr>
+        <td>Carlos</td>
+        <td>34</td>
+        <td>México</td>
+      </tr>
+    </table>
+    <pre><code>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;th&gt;Edad&lt;/th&gt;&lt;th&gt;País&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Ana&lt;/td&gt;&lt;td&gt;28&lt;/td&gt;&lt;td&gt;España&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>5) Accesibilidad en tablas</h2>
+    <table>
+      <caption>Usuarios registrados</caption>
+      <thead>
+        <tr>
+          <th scope="col">Nombre</th>
+          <th scope="col">Edad</th>
+          <th scope="col">País</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Lucía</td>
+          <td>22</td>
+          <td>Argentina</td>
+        </tr>
+        <tr>
+          <td>José</td>
+          <td>29</td>
+          <td>Colombia</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="nota">Las etiquetas <code>&lt;caption&gt;</code>, <code>&lt;thead&gt;</code> y <code>&lt;tbody&gt;</code> mejoran la accesibilidad y legibilidad.</p>
+  </section>
+</body>
+</html>

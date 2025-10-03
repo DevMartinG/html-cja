@@ -1,0 +1,10 @@
+{
+    "configurations": [
+        {
+            "type": "chrome",
+            "name": "http://127.0.0.1:3000/9 Main Points/1.basic doc structure/index_plus.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/9 Main Points/1.basic doc structure/index_plus.html"
+        }
+    ]
+}

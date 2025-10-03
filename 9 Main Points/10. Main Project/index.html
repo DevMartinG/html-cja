@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Proyecto Final - HTML Básico</title>
+  <meta name="description" content="Proyecto de demostración integrando HTML, CSS y JavaScript">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 1. Estructura -->
+  <header>
+    <h1>Mi Proyecto Final</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 2. Texto -->
+  <main>
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Hola 👋 soy un <strong>desarrollador en formación</strong>. Estoy aprendiendo HTML, CSS y JavaScript.</p>
+      <p class="cita">"El código es poesía".</p>
+    </section>
+
+    <!-- 3. Listas -->
+    <section>
+      <h2>Mis habilidades</h2>
+      <ul>
+        <li>HTML (estructura)</li>
+        <li>CSS (estilos)</li>
+        <li>JavaScript (interacción)</li>
+      </ul>
+    </section>
+
+    <!-- 4. Multimedia -->
+    <section id="portafolio">
+      <h2>Portafolio multimedia</h2>
+      <img src="media/foto.jpg" alt="Foto ejemplo" class="img-hover">
+      <p>Mi primera imagen con efecto hover.</p>
+
+      <h3>Audio</h3>
+      <audio controls id="audio">
+        <source src="media/musica.mp3" type="audio/mpeg">
+      </audio>
+      <button id="play-audio">▶ Reproducir</button>
+      <button id="pause-audio">⏸ Pausar</button>
+
+      <h3>Video</h3>
+      <video id="video" width="300" controls>
+        <source src="media/video.mp4" type="video/mp4">
+      </video>
+      <button id="mute-video">🔇 Silenciar</button>
+      <button id="unmute-video">🔊 Sonido</button>
+    </section>
+
+    <!-- 5. Formulario -->
+    <section id="contacto">
+      <h2>Formulario de contacto</h2>
+      <form id="form-contacto">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required minlength="3">
+
+        <label for="email">Correo:</label>
+        <input type="email" id="email" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" rows="4" required></textarea>
+
+        <label>
+          <input type="checkbox" id="acepto"> Acepto términos
+        </label>
+
+        <button type="submit">Enviar</button>
+      </form>
+      <div id="resultado"></div>
+    </section>
+  </main>
+
+  <!-- 6. Semántica + 7. Contenedores -->
+  <aside>
+    <h3>Enlaces útiles</h3>
+    <ul>
+      <li><a href="https://developer.mozilla.org/es/">MDN Docs</a></li>
+      <li><a href="https://www.w3schools.com/">W3Schools</a></li>
+    </ul>
+  </aside>
+
+  <!-- 8. Footer con metadatos + 9. Accesibilidad -->
+  <footer>
+    <p>&copy; 2025 Proyecto Final - <span aria-label="Un corazón">❤️</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

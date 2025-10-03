@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ejemplos de Formularios en HTML</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+      padding: 28px;
+      max-width: 960px;
+      margin: auto;
+    }
+
+    section {
+      border: 1px solid #ddd;
+      padding: 16px;
+      margin: 16px 0;
+      border-radius: 8px;
+      background: #fafafa;
+    }
+
+    input, select, textarea, button {
+      display: block;
+      margin: 6px 0;
+      padding: 8px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    button {
+      background: #0066cc;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #004999;
+    }
+
+    pre {
+      background: #222;
+      color: #eee;
+      padding: 12px;
+      overflow: auto;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+
+    .nota {
+      font-size: 0.95rem;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <h1>Formularios y entradas en HTML</h1>
+  <p class="nota">Los formularios permiten recopilar información del usuario. Son esenciales en login, registro, encuestas, etc.</p>
+
+  <section>
+    <h2>1) Formulario básico</h2>
+    <form>
+      <label>Nombre:</label>
+      <input type="text" placeholder="Escribe tu nombre">
+
+      <label>Email:</label>
+      <input type="email" placeholder="correo@ejemplo.com">
+
+      <label>Contraseña:</label>
+      <input type="password">
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <pre><code>&lt;form&gt;
+  &lt;input type="text" placeholder="Nombre"&gt;
+  &lt;input type="email" placeholder="Correo"&gt;
+  &lt;input type="password"&gt;
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>2) Selección y opciones</h2>
+    <form>
+      <label>Selecciona tu país:</label>
+      <select>
+        <option>España</option>
+        <option>México</option>
+        <option>Argentina</option>
+        <option>Colombia</option>
+      </select>
+
+      <label>Selecciona tus intereses:</label>
+      <input type="checkbox"> Tecnología
+      <input type="checkbox"> Música
+      <input type="checkbox"> Deportes
+    </form>
+  </section>
+
+  <section>
+    <h2>3) Radios y área de texto</h2>
+    <form>
+      <p>¿Qué prefieres?</p>
+      <input type="radio" name="opcion"> Café
+      <input type="radio" name="opcion"> Té
+      <input type="radio" name="opcion"> Agua
+
+      <label>Comentarios:</label>
+      <textarea rows="4" placeholder="Escribe algo..."></textarea>
+    </form>
+  </section>
+
+  <section>
+    <h2>4) Validación HTML5</h2>
+    <form>
+      <label>Email válido (obligatorio):</label>
+      <input type="email" required>
+
+      <label>Edad (mínimo 18, máximo 99):</label>
+      <input type="number" min="18" max="99" required>
+
+      <button type="submit">Validar</button>
+    </form>
+    <p class="nota">El navegador valida antes de enviar.</p>
+  </section>
+</body>
+</html>

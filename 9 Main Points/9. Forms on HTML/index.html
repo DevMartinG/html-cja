@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ejemplo de formularios en HTML</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+      padding: 20px;
+    }
+    form {
+      border: 1px solid #ccc;
+      padding: 16px;
+      border-radius: 6px;
+      max-width: 400px;
+      background: #fafafa;
+    }
+    label {
+      display: block;
+      margin: 8px 0 4px;
+    }
+    input, textarea, select, button {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 12px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+    }
+    button {
+      background: #2196f3;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1976d2;
+    }
+  </style>
+</head>
+<body>
+  <h1>Formulario básico</h1>
+  <form>
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="email">Correo electrónico:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="mensaje">Mensaje:</label>
+    <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+    <label for="pais">País:</label>
+    <select id="pais" name="pais">
+      <option value="">Selecciona tu país</option>
+      <option value="es">España</option>
+      <option value="mx">México</option>
+      <option value="ar">Argentina</option>
+      <option value="pe">Perú</option>
+    </select>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <p><strong>Nota:</strong> Este formulario no envía datos reales, solo sirve como demostración.</p>
+</body>
+</html>

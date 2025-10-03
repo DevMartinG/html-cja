@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Multimedia interactiva</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Ejemplos multimedia con controles personalizados</h1>
+
+  <section>
+    <h2>Imagen</h2>
+    <img src="media/ejemplo.jpg" alt="Imagen de ejemplo" class="img-hover" />
+  </section>
+
+  <section>
+    <h2>Audio</h2>
+    <audio id="audio-demo">
+      <source src="media/ejemplo.mp3" type="audio/mpeg">
+    </audio>
+    <div class="controls">
+      <button id="play-audio">▶ Reproducir</button>
+      <button id="pause-audio">⏸ Pausar</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Video</h2>
+    <video id="video-demo" width="400">
+      <source src="media/ejemplo.mp4" type="video/mp4">
+    </video>
+    <div class="controls">
+      <button id="play-video">▶ Reproducir</button>
+      <button id="pause-video">⏸ Pausar</button>
+      <button id="mute-video">🔇 Silenciar</button>
+      <button id="unmute-video">🔊 Activar sonido</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Iframe (contenido externo)</h2>
+    <iframe id="iframe-demo" width="400" height="250" src="https://www.wikipedia.org"></iframe>
+    <div class="controls">
+      <button id="cambiar-iframe">Cambiar a YouTube</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

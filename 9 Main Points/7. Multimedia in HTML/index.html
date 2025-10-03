@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Multimedia en HTML</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+      padding: 28px;
+      max-width: 960px;
+      margin: auto;
+    }
+
+    section {
+      border: 1px solid #ddd;
+      padding: 16px;
+      margin: 16px 0;
+      border-radius: 8px;
+      background: #fafafa;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+
+    video, audio {
+      display: block;
+      margin-top: 12px;
+      max-width: 100%;
+    }
+
+    pre {
+      background: #222;
+      color: #eee;
+      padding: 12px;
+      overflow: auto;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+
+    .nota {
+      font-size: 0.95rem;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <h1>Multimedia en HTML</h1>
+  <p class="nota">Las etiquetas multimedia permiten mostrar imágenes, reproducir audio y video directamente en el navegador.</p>
+
+  <section>
+    <h2>1) Imagen (&lt;img&gt;)</h2>
+    <img src="https://via.placeholder.com/400x200.png?text=Ejemplo+Imagen" alt="Imagen de ejemplo" />
+    <pre><code>&lt;img src="imagen.png" alt="Descripción"&gt;</code></pre>
+    <p class="nota">El atributo <code>alt</code> es importante para accesibilidad y SEO.</p>
+  </section>
+
+  <section>
+    <h2>2) Audio (&lt;audio&gt;)</h2>
+    <audio controls>
+      <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+      Tu navegador no soporta audio.
+    </audio>
+    <pre><code>&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>3) Video (&lt;video&gt;)</h2>
+    <video controls width="400">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+    <pre><code>&lt;video controls width="400"&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+  </section>
+
+  <section>
+    <h2>4) Iframe (&lt;iframe&gt;)</h2>
+    <iframe width="400" height="250" src="https://www.youtube.com/embed/tgbNymZ7vqY" frameborder="0" allowfullscreen></iframe>
+    <pre><code>&lt;iframe src="https://www.youtube.com/embed/ID"&gt;&lt;/iframe&gt;</code></pre>
+  </section>
+</body>
+</html>
